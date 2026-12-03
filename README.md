@@ -52,3 +52,5 @@ Built with help from AI. The traffic jams were handcrafted by traffic.
 ## License
 
 MC Nightshift is a free-to-use, closed-source launcher. You can share the official download link and publish your own results. Each emulator and dependency linked above has its own license. [Launcher binary license](LICENSE.txt)
+
+Copying or reconstructing parts of Nightshift’s implementation from the executable for use in another build requires written permission from xxghostkiller, subject to applicable law. This includes AI-assisted decompilation, translation, or rewriting of that code.
