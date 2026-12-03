@@ -1,0 +1,10 @@
+# This repository hosts public documentation. Release binaries are uploaded separately.
+*
+!/.gitignore
+!/README.md
+!/LICENSE.txt
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/benchmark.md
+!/images/
+!/images/first-launch.png

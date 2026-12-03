@@ -1,0 +1,13 @@
+MC Nightshift launcher binary license
+Copyright (c) 2026 xxghostkiller. All rights reserved.
+
+You may download, install and run the unmodified MC Nightshift launcher free
+of charge. You may keep backup copies, share the official download link, and
+publish your own gameplay and benchmark results.
+
+The launcher is proprietary. Modifying or redistributing the launcher, or
+distributing copies of its source code, requires written permission from
+xxghostkiller, except where applicable law provides otherwise.
+
+These terms apply only to MC Nightshift. Independently obtained emulators,
+upscalers, runtimes and games are governed by their respective owners' terms.
